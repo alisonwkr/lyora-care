@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" href="image/LOGOword.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#14261C;--bg2:#1B3326;--card:#223D2E;--ink:#EDEBE3;--mute:#B9C2B0;--sage:#A3A878;--accent:#B8532A;--accent-ink:#fff;
 --c-clinic:#5FA183;--c-cafe:#C08A45;--c-studio:#A3A878;--c-med:#D0693A;--line:rgba(237,235,227,.14);--r:26px;
@@ -121,6 +121,16 @@ footer{background:#2F4D3B}
 h4{color:var(--accent)}
 #msg.err{color:#A8321B}
 
+  /* Calm mode */
+:root{--serif:'Lora',Georgia,serif}
+h1,h2,h3{line-height:1.2;letter-spacing:0}
+html{scroll-behavior:auto}
+.blob{display:none}
+[data-p]{transform:none!important}
+@keyframes rise{from{opacity:0}to{opacity:1}}
+.rv{transform:none;transition:opacity .9s}
+.rv.on{transform:none}
+.card:hover .sp img{transform:none}
 
 </style>
 </head>
