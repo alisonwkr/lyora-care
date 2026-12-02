@@ -25,7 +25,7 @@ section{padding:96px 0;position:relative;border-top:1px solid var(--line)}
 /* nav: transparent over the hero, then a full-width translucent dark bar flush with the top */
 nav{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
 nav .in{max-width:1120px;margin:0 auto;padding:22px;display:flex;align-items:center;gap:24px;transition:padding .3s}
-nav.small{background:rgba(24,40,31,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(0,0,0,.5)}
+nav.small{background:rgba(24,40,31,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(24,40,31,.5)}
 nav.small .in{padding-top:10px;padding-bottom:10px}
 .logo{font:600 1.7rem var(--serif);text-decoration:none;margin-right:auto}
 .logo span:nth-child(1){color:#F0A27A!important}
