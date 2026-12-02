@@ -22,10 +22,10 @@ section{padding:96px 0;position:relative}
 .tag{display:inline-block;font-size:.8rem;font-weight:700;padding:4px 14px;border-radius:999px;background:color-mix(in srgb,var(--pc,var(--accent)) 22%,transparent);color:var(--ink)}
 
 /* nav: transparent over the hero, then a floating cream pill when scrolled */
-nav{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px)}
-nav .in{max-width:1120px;margin:0 auto;padding:22px;display:flex;align-items:center;gap:24px;border-radius:999px;transition:padding .3s,margin .3s,background .3s,box-shadow .3s}
-nav.small .in{max-width:min(1080px,calc(100% - 24px));margin-top:10px;padding:10px 12px 10px 26px;background:rgba(250,252,246,.95);backdrop-filter:blur(12px);box-shadow:0 14px 34px -16px rgba(28,48,36,.55)}
-.logo{font:600 1.7rem var(--serif);text-decoration:none;margin-right:auto}
+nav{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
+nav .in{max-width:1120px;margin:0 auto;padding:22px;display:flex;align-items:center;gap:24px;transition:padding .3s}
+nav.small{background:rgba(250,252,246,.7);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(28,48,36,.4)}
+nav.small .in{padding-top:10px;padding-bottom:10px}.logo{font:600 1.7rem var(--serif);text-decoration:none;margin-right:auto}
 .logo span:nth-child(1){color:#9A3F18!important}
 .logo span:nth-child(2){color:#4B4A1F!important}
 .links{display:flex;gap:22px;align-items:center}
