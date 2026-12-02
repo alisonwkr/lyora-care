@@ -24,7 +24,7 @@ section{padding:96px 0;position:relative}
 /* nav: transparent over the hero, then a floating cream pill when scrolled */
 nav{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
 nav .in{max-width:1120px;margin:0 auto;padding:22px;display:flex;align-items:center;gap:24px;transition:padding .3s}
-nav.small{background:rgba(250,252,246,.7);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(28,48,36,.4)}
+nav.small{background:rgba(250,252,246,.4);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(28,48,36,.4)}
 nav.small .in{padding-top:10px;padding-bottom:10px}.logo{font:600 1.7rem var(--serif);text-decoration:none;margin-right:auto}
 .logo span:nth-child(1){color:#9A3F18!important}
 .logo span:nth-child(2){color:#4B4A1F!important}
